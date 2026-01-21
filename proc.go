@@ -7,7 +7,6 @@ import (
 	"strings"
 )
 
-// Retourne la liste des PIDs
 func ListPIDs() ([]int, error) {
 	// Lire /proc
 	directories, err := os.ReadDir("/proc")
