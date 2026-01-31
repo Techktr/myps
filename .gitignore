@@ -1,0 +1,26 @@
+myps
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Fichiers de test
+*.test
+*.out
+coverage.out
+coverage.html
+
+# Dépendances vendorisées (si tu utilises vendor/)
+vendor/
+
+# IDE / Éditeurs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
